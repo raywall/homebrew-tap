@@ -1,29 +1,29 @@
 class Harnesslang < Formula
   desc "Build and run AI agents with HarnessLang"
   homepage "https://raywall.github.io/harness-lang/"
-  version "0.7.5"
+  version "0.7.6"
 
   on_macos do
     on_arm do
-      url "https://github.com/raywall/homebrew-tap/releases/download/v0.7.5/harness-darwin-arm64.tar.gz"
-      sha256 "26c83fa659b8e413844dddbc354ac8cf450c5e07bab6473bb127239452d6df5f"
+      url "https://github.com/raywall/homebrew-tap/releases/download/v0.7.6/harness-darwin-arm64.tar.gz"
+      sha256 "bf40a1298c5b682d86d5893f18d021b4a4dd9c39ae2e0482842ea87bf9fdd39e"
     end
 
     on_intel do
-      url "https://github.com/raywall/homebrew-tap/releases/download/v0.7.5/harness-darwin-amd64.tar.gz"
-      sha256 "a5923e635cf13235ae9fe73badfc6fbd4ca23f465cae4c2fd7158f5594b15bb9"
+      url "https://github.com/raywall/homebrew-tap/releases/download/v0.7.6/harness-darwin-amd64.tar.gz"
+      sha256 "355c4a316b819c902c80c91043ecebc7053824bf434f6cbf877fb1de58be836b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/raywall/homebrew-tap/releases/download/v0.7.5/harness-linux-arm64.tar.gz"
-      sha256 "1e6ea19cc742e17095f7afdda13ad4ab69ffae203e0c5e22c705cf7f076aefcc"
+      url "https://github.com/raywall/homebrew-tap/releases/download/v0.7.6/harness-linux-arm64.tar.gz"
+      sha256 "7d029be37ad7f7550be4e0b4e09706d7447e4b68716f721fb3693a6c9fca8d16"
     end
 
     on_intel do
-      url "https://github.com/raywall/homebrew-tap/releases/download/v0.7.5/harness-linux-amd64.tar.gz"
-      sha256 "48787fc3d3d9042e2e25a0023467dd62217d73f7c3b4c3d716ed022b217a2a7f"
+      url "https://github.com/raywall/homebrew-tap/releases/download/v0.7.6/harness-linux-amd64.tar.gz"
+      sha256 "125e0de19f21a085c56a2c274d37cfdf1d894837c668359bc9fd5cb75add0fff"
     end
   end
 
